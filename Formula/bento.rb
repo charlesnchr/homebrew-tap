@@ -9,9 +9,9 @@
 class Bento < Formula
   desc "Menu-bar app for screenshots, window management, clipboard, notes and todos"
   homepage "https://github.com/charlesnchr/bento"
-  url "https://github.com/charlesnchr/bento/releases/download/v0.7.23/Bento-0.7.23.zip", using: :nounzip
-  version "0.7.23"
-  sha256 "eef68cba962ea2aad9be12c14089e78ec9e1834df52bac2c46135ab5010c5b4a"
+  url "https://github.com/charlesnchr/bento/releases/download/v0.7.24/Bento-0.7.24.zip", using: :nounzip
+  version "0.7.24"
+  sha256 "88457e944d7844f44bc0dd045cc9ebe007cc786ee65e7cfa037e153adf24a83a"
   license "MIT"
 
   depends_on arch: :arm64
